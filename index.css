@@ -1,0 +1,7 @@
+#hero{
+    background-image: url(https://images.pexels.com/photos/7290089/pexels-photo-7290089.jpeg);
+    height: 80vh;
+    background-size: cover;
+    background-repeat: no-repeat;
+    color: #fff;
+}
